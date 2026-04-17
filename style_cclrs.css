@@ -1,0 +1,97 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 3.2% 4% 4% 4%;
+    /* background-image: radial-gradient(circle at top, #0F1122 0%, #05060C 70%);
+    color: white; */
+}
+
+h1 {
+    font-family: DejaVu serif, serif;
+    text-align: center;
+}
+h2, h3, h4 {
+    color: #424242;
+    font-family: DejaVu serif, serif;
+}
+h4 {
+    margin-bottom: 0px;
+}
+
+apostille {
+    color: #707070;
+    font-style: italic;
+    font-size: 14px
+}
+
+figure {
+    background-color: #f8f9fa;
+    float: right;
+    clear: none;
+    border: 1px solid #c8ccd1;
+    border-bottom: 0;
+    border-collapse: collapse;
+    display: table;
+    text-align: center;
+
+    margin: 0px 0px auto 10px;
+}
+
+figcaption {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: .875rem;
+    color: #202122;
+    background-color: inherit;
+    border: inherit;
+    border-top: 0;
+    display: table-caption;
+    text-align: start;
+    caption-side: bottom;
+    line-height: 1.4em;
+
+    padding: 0 6px 6px 6px;
+}
+
+.obfusc_a {
+    vertical-align: middle;
+    margin: 3px;
+    border: 1px solid #c8ccd1;
+}
+
+@counter-style articles {
+    system: extends decimal;
+    prefix: "Article ";
+    suffix: "ᵉ. ";
+}
+.list-articles {
+    list-style-type: articles;
+    margin-left: 40px;
+}
+
+table, th, td {
+  border: 1px solid;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  font-size: 11px;
+}
+
+-colors-cba- {
+    color:#000cba;
+    color:#00c0ba;
+    color:#00cb0a;
+    color:#0c00ba;
+    color:#0c0b0a;
+    color:#0cb00a;
+    color:#c000ba;
+    color:#c00b0a;
+    color:#c0b00a;
+    color:#cb000a;
+    color:#00cba0;
+    color:#0c0ba0;
+    color:#0cb0a0;
+    color:#c00ba0;
+    color:#c0b0a0;
+    color:#cb00a0;
+    color:#c0ba00;
+    color:#cb0a00;
+    color:#cba000;
+}
